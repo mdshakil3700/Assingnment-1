@@ -101,4 +101,78 @@ nav{
      background-color:rgb(23, 23, 134);
 }
 
+
+
+/* maine */
+.wrap {
+  max-width: 1000px;
+  margin:auto;
+  height: auto;
+}
  
+h1 {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 50px 0 25px;
+}
+ 
+.grid {
+  display: grid;
+ grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+
+}
+ 
+.card {
+  background: var;
+  border: 1px solid var;
+  border-radius: 14px;
+  box-shadow: var;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #f4f4f4;
+}
+ 
+.card img {
+  /* width: 100%;
+  height: auto; */
+  object-position: top center
+  aspect-ratio: 4 / 3;
+  display: block;
+  border-radius: 20PX;
+   
+}
+ 
+.card-info {
+  padding: 16px 18px 20px;
+}
+ 
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var;
+  margin: 0 0 6px;
+}
+ 
+.name {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+ 
+.role {
+  font-size: 13px;
+  color: var;
+  margin: 0;
+  line-height: 1.4;
+}
+ 
+ @media (max-width: 520px) { 
+  .grid { grid-template-columns: 1fr; }
+  h1 { font-size: 24px; }
+}
