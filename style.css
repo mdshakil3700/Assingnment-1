@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+}
+
+/* nave bare */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:white;
+    padding: 20px;
+    width: 100%;
+}
+.box1{
+    display: flex;
+    flex: 1;
+   justify-content: center;
+}
+.box2{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+.box2 ul {
+    display: flex;
+    margin: 12px;
+    list-style: none;
+    text-decoration: none;  
+}
+.box2 ul a{
+    margin: 10px;
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    font-size: 18px;  
+}
+.box3{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+.box3 button{
+    background-color: blue;
+   border: none;
+    padding:  12px 30px;
+    border-radius: 10px;
+}
+.box3 button:hover{
+   background-color: rgb(84, 84, 224);
+}  
+.box3 button a{
+     text-decoration: none;
+     color: aliceblue;
+}
+/* hader */
