@@ -5,165 +5,327 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignment-1</title>
    <link rel="stylesheet" href="style.css">
+
+ <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- font awsm cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
 </head>
 <body>
 
 
-    
-    <nav>
-        <div class="box1">
-            <img src="assets/logo.png" alt="nav photo">
+   <header>
+        <nav class="navbar container">
+            <!-- frist div -->
+            <div>
+                <img src="./assets/logo.png" alt="">
+            </div>
+            <!-- secound div -->
+            <div class="navbar-secound-div">
+                <ul>
+                    <li><a href="">Speakers</a></li>
+                    <li><a href="">Schedule</a></li>
+                    <li><a href="">Tracks</a></li>
+                    <li><a href="">Venue</a></li>
+                    <li><a href="">Blog</a></li>
+                </ul>
+            </div>
+            <!-- thiard div -->
+            <div>
+
+                <button class="common-btn">Register Now</button>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+        <!-- bannar section -->
+        <section class="bannar-section ">
+            <div class="container bannar-div ">
+
+                <h1>Code.Connect.Create</h1>
+                <p>Join 4,000+ engineers,..founders, and builders at the premier developer <br> conference of 2026. Three
+                    days
+                    of cutting-edge talks, hands-on workshops, <br> and meaningful connections.</p>
+
+                <button style="width: 150px; height: 20pxpx; margin-top: 120px;" class="common-btn">
+                    Register Now
+                </button>
+            </div>
+
+        </section>
+        <!-- Meet the Speakers -->
+        <section>
+            <div class="container">
+
+                <h1 class="zoom" style="text-align: center; margin-top: 50px;">Meet the Speakers</h1>
+
+                <div class="meet-containt-div">
+                    <div class="card">
+                        <img src="./assets/andrej.png" alt="">
+                        <p style="padding-block: 5px; padding-inline: 30px; 
+                            font-size: smaller; font-weight: bold;
+                             color: blue;">
+                            AI / ML</p>
+                        <h4 style="padding-block: 5px;
+                         padding-inline: 30px;font-size: large;
+                          font-weight: bolder;">
+                            Andrej Karpathy</h4>
+                        <p style="padding-block: 5px; padding-inline: 30px;
+                             margin-bottom: 20px; font-size: medium; font-weight:bolder;
+                              color: gray;">
+                            Pretraining team, Pretraining</p>
+
+                    </div>
+                    <div class="card">
+                        <img src="./assets/demis.png" alt="">
+                        <p style="padding-block: 5px; padding-inline: 30px; 
+                            font-size: smaller; font-weight: bold;
+                             color: blue;">
+                            Cloud & DevOps</p>
+                        <h4 style="padding-block: 5px;
+                         padding-inline: 30px;font-size: large;
+                          font-weight: bolder;">
+                            Demis Hassabis</h4>
+                        <p style="padding-block: 5px; padding-inline: 30px;
+                             margin-bottom: 20px; font-size: medium; font-weight:bolder;
+                              color: gray;">
+                            Pretraining team, PretrainingCo-Founder and CEO, Google DeepMind
+                    </div>
+                    <div class="card">
+                        <img src="./assets/gary.png" alt="">
+                        <p style="padding-block: 5px; padding-inline: 30px; 
+                            font-size: smaller; font-weight: bold;
+                             color: blue;">
+                            Frontend</p>
+                        <h4 style="padding-block: 5px;
+                         padding-inline: 30px;font-size: large;
+                          font-weight: bolder;">
+                            Gary Marcus</h4>
+                        <p style="padding-block: 5px; padding-inline: 30px;
+                             margin-bottom: 20px; font-size: medium; font-weight:bolder;
+                              color: gray;">
+                            Staff Engineer, Vercel</p>
+                    </div>
+                    <div class="card">
+                        <img src="./assets/mustafa.png" alt="">
+                        <p style="padding-block: 5px; padding-inline: 30px; 
+                            font-size: smaller; font-weight: bold;
+                             color: blue;">
+                            Security</p>
+                        <h4 style="padding-block: 5px;
+                         padding-inline: 30px;font-size: large;
+                          font-weight: bolder;">
+                            Mustafa Suleyman</h4>
+                        <p style="padding-block: 5px; padding-inline: 30px;
+                             margin-bottom: 20px; font-size: medium; font-weight:bolder;
+                              color: gray;">
+                            CEO of Microsoft AI</p>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Secure Your Spot section -->
+        <section>
+            <div class="container">
+                <div style="text-align: center;">
+                    <h1 style="margin-bottom: 15px;">Secure Your Spot</h1>
+                    <p>Early-bird pricing ends August 15, 2026.</p>
+
+                </div>
+                <!-- parent div -->
+                <div class="Secure-parent-box">
+                    <div class="box">
+                        <p>Standard</p>
+                        <h1>$399</h1>
+                        <p style="margin-bottom: 20px;">per person</p>
+
+                        <hr style="margin-bottom: 20px; color: gray;">
+
+                        <ul class="secure-ul">
+                            <li>Access to all 3 conference days</li>
+                            <li>48 curated technical talks</li>
+                            <li>2 workshop sessions</li>
+                            <li>Networking lunch & coffee breaks</li>
+                            <li>Conference swag bag</li>
+                            <li>Digital recordings (30 days)</li>
+                        </ul>
+                        <div class="common-btn2">Get Standard</div>
+
+                    </div>
+                    <div class=" box-2">
+                        <p>PRO</p>
+                        <h1>$749</h1>
+                        <p style="margin-bottom: 20px;">per person</p>
+
+                        <hr style="margin-bottom: 20px; color: gray;">
+
+                        <ul class="secure-ul">
+
+                            <li>Everything in Standard</li>
+                            <li>Unlimited workshop access </li>
+                            <li>Speaker meet & greet</li>
+                            <li>VIP networking dinner</li>
+                            <li>lifetime recording access</li>
+                            <li>1-on-1 mentorship(30 min)</li>
+                        </ul>
+                        <div class="common-btn2">Get Pro</div>
+
+                    </div>
+                    <div class="box">
+                        <p>Team</p>
+                        <h1>$5,999</h1>
+                        <p style="margin-bottom: 20px;">up to 10 people</p>
+
+                        <hr style="margin-bottom: 20px; color: gray;">
+
+                        <ul class="secure-ul">
+                            <li>Everything in Pro (10 seats)</li>
+                            <li>Dedicated team lounge access</li>
+                            <li>Private workshop booking</li>
+                            <li>Company logo on event page</li>
+                            <li>Recruitment booth (1 day)</li>
+                            <li>Priority customer support</li>
+                        </ul>
+                        <div class="common-btn2">Contact Us </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Frequently Asked Questions -->
+
+        <section>
+            <div style="padding: 20px;" class="container">
+                <h1 style="text-align: center; margin-bottom: 30px; 
+                ">Frequently Asked Questions</h1>
+
+                <div>
+
+                    <!-- qs-1 -->
+
+
+                    <div style="box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); 
+                    margin-block: 30px;"
+                        class="Frequently-div">
+                        <div style="display: flex; justify-content: space-between; margin-block: 15px;">
+                            <h4>What is HTML?</h4>
+                            <p style="height: 15px; width: 15px;">+</p>
+
+                        </div>
+                        <hr style="margin-block: 10px;">
+                        <p>HTML stands for HyperText Markup Language. It is used to create web pages.</p>
+                    </div>
+
+                    <!-- qs-2 -->
+
+                    <div style="box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); margin-block: 30px;"
+                        class="Frequently-div">
+                        <div style="display: flex; justify-content: space-between; margin-block: 15px;">
+                            <h4>What is CSS?</h4>
+                            <p style="height: 15px; width: 15px;">+</p>
+
+                        </div>
+                        <hr style="margin-block: 10px;">
+                        <p>CSS (Cascading Style Sheets) is used to style HTML elements.
+                            It controls colors, fonts, spacing,
+                            layouts, animations, and makes websites visually attractive.</p>
+                    </div>
+
+                    <!-- qs-3 -->
+
+
+                    <div style="box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); margin-block: 30px;"
+                        class="Frequently-div">
+                        <div style="display: flex; justify-content: space-between; margin-block: 15px;">
+                            <h4>What is JavaScript?</h4>
+                            <p style="height: 15px; width: 15px;">+</p>
+
+                        </div>
+                        <hr style="margin-block: 10px;">
+                        <p>JavaScript adds interactivity and dynamic features to websites.</p>
+                    </div>
+
+                    <!-- qs-4 -->
+
+
+                    <div style="box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); margin-block: 30px;"
+                        class="Frequently-div">
+                        <div style="display: flex; justify-content: space-between; margin-block: 15px;">
+                            <h4>What is React?</h4>
+                            <p style="height: 15px; width: 15px;">+</p>
+
+                        </div>
+                        <hr style="margin-block: 10px;">
+                        <p>React is a JavaScript library for building interactive user interfaces.</p>
+                    </div>
+
+                    <!-- qs-5 -->
+
+
+                    <div style="box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); margin-block: 30px;"
+                        class="Frequently-div">
+                        <div style="display: flex; justify-content: space-between; margin-block: 15px;">
+                            <h4>What is GitHub?</h4>
+                            <p style="height: 15px; width: 15px;">+</p>
+
+                        </div>
+                        <hr style="margin-block: 10px;">
+                        <p>GitHub is a platform for hosting and collaborating on Git repositories.</p>
+                    </div>
+
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- footer -->
+
+    <footer class="footer">
+        <div class="container footer-top">
+            <!-- Logo -->
+            <div>
+                <div style="display: flex; gap: 5px; align-items: center">
+
+                    <img src="./assets/logo-mini.png" alt="">
+                    <h4 class="">DEVCONF 2006</h4>
+
+                </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-links">
+                <a  href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://bd.linkedin.com/"><i
+                        class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/"><i class="fa-brands fa-github"></i></a>
+                <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+
+            </div>
         </div>
 
+        <hr>
 
-        <div class="box2">
-            <ul>
-                <li class="tag"><a href="">Speakers</a></li>
-                <li class="tag"><a href="">Schedule</a></li>
-                <li class="tag"><a href="">Tracks</a></li>
-                <li class="tag"><a href="">Venue</a></li>
-                <li class="tag"><a href="">Blog</a></li>
-            </ul>
+        <div class="footer-bottom">
+            <p>&copy 2026 Your Company. All Rights Reserved.</p>
         </div>
-    
-
-        <div class="box3">
-           <a href="" class="btn">Register Now</a>
-        </div>
-    </nav>
-
-
-
-
-   <header class="hero-section">
-  <div class="hero-connect">
-    <h1 class="hero-title">Code. <em>Connect</em>. Create</h1>
-    <p>
-      Join 4,000+ engineers, founders, and builders at the premier developer<br>
-      conference of 2026. Three days of cutting-edge talks, hands-on workshops,<br>
-      and meaningful connections.
-    </p>
-    <a href="" class="button">Register Now</a>
-</div>
-</header>
-
-
-
- <div class="wrap">
-    <h1>Meet the Speakers</h1>
-    <div class="grid">
- 
-
-      <div class="card">
-        <img src="assets/andrej.png" alt="Andrej Karpathy">
-        <div class="card-info">
-          <p class="eyebrow">AI 100</p>
-          <p class="name">Andrej Karpathy</p>
-          <p class="role">Founder, Eureka Labs</p>
-        </div>
-      </div>
- 
-
-      <div class="card">
-        <img src="assets/demis.png" alt="Demis Hassabis">
-        <div class="card-info">
-          <p class="eyebrow">CLOUD 100 EUROPE</p>
-          <p class="name">Demis Hassabis</p>
-          <p class="role">Co-Founder and CEO, Google DeepMind</p>
-        </div>
-      </div>
- 
-
-
-      <div class="card">
-        <img src="assets/gary.png" alt="Gary Marcus">
-        <div class="card-info">
-          <p class="eyebrow">FOUNDER</p>
-          <p class="name">Gary Marcus</p>
-          <p class="role">NYU Professor, Author</p>
-        </div>
-      </div>
- 
-
-
-      <div class="card">
-        <img src="assets/mustafa.png" alt="Mustafa Suleyman">
-        <div class="card-info">
-          <p class="eyebrow">SECURITY</p>
-          <p class="name">Mustafa Suleyman</p>
-          <p class="role">CEO of Microsoft AI</p>
-        </div>
-      </div>
-
-
-      
-    </div>
-  </div>
-
-
-
-
-
-
-
-<div class="box">
-  <h1 class="pricing-title">Secure Your Spot</h1>
-  <p class="subtitle">Early-bird pricing ends August 15, 2026.</p>
- 
-  <div class="cards">
- 
-    <div class="card2">
-      <div class="eyebrow">Standard</div>
-      <div class="price">$399</div>
-      <div class="price-note">per person</div>
-      <div class="divider"></div>
-      
-      <ol>
-        <li>Access to all 3 conference days</li>
-        <li>All curated technical talks</li>
-        <li>2 workshop sessions</li>
-        <li>Networking lunch &amp coffee breaks</li>
-        <li>Conference swag bag</li>
-        <li>Digital recordings (30 days)</li>
-      </ol>
-      <button class="cta1">Get Standard</button>
-    </div>
- 
-    <div class="card2 featured">
-      <div class="eyebrow">Pro </div>
-      <div class="price">$749</div>
-      <div class="price-note">per person</div>
-      <div class="divider"></div>
-      <ol>
-        <li>Everything in Standard</li>
-        <li>Unlimited workshop access</li>
-        <li>Speaker meet &amp greet</li>
-        <li>VIP networking dinner</li>
-        <li>Lifetime recording access</li>
-        <li>1-on-1 mentorship (30 min)</li>
-      </ol>
-      <button class="cta2">Get Pro</button>
-    </div>
- 
-    <div class="card2">
-      <div class="eyebrow">Team</div>
-      <div class="price">$5,999</div>
-      <div class="price-note">up to 10 seats</div>
-      <div class="divider"></div>
-      <ol>
-        <li>Everything in Pro (10 seats)</li>
-        <li>Dedicated team lounge access</li>
-        <li>Private workshop booking</li>
-        <li>Company logo on event page</li>
-        <li>Recruitment booth (1 day)</li>
-        <li>Priority customer support</li>
-      </ol>
-      <button class="cta3">Contact Us</button>
-    </div>
-
-  </div>
-</div>
-
+    </footer>
 
 
 
